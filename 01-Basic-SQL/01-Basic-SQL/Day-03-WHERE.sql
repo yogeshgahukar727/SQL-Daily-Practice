@@ -1,4 +1,3 @@
-```sql
 -- =====================================================
 -- SQL DAILY PRACTICE
 -- TOPIC: WHERE CLAUSE
